@@ -1,0 +1,6 @@
+export { default as Tooltip } from 'primevue/tooltip'
+export { default as Ripple } from 'primevue/ripple'
+export { default as FocusTrap } from 'primevue/focustrap'
+export { default as StyleClass } from 'primevue/styleclass'
+export { default as AnimateOnScroll } from 'primevue/animateonscroll'
+export { default as KeyFilter } from 'primevue/keyfilter'
